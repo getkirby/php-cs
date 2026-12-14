@@ -20,7 +20,7 @@
 	},
 	"require": {
 		"php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
-		"friendsofphp/php-cs-fixer": "3.95.30"
+		"friendsofphp/php-cs-fixer": "3.95.33"
 	},
 	"autoload": {
 		"psr-4": {
@@ -42,7 +42,7 @@
 		],
 		"analyze:composer": [
 			"composer validate --strict --no-check-version --no-check-all",
-			"cpx icanhazstring/composer-unused:0.9.7 --no-progress"
+			"cpx icanhazstring/composer-unused:0.9.9 --no-progress"
 		],
 		"ci": [
 			"@fix",
@@ -50,6 +50,6 @@
 			"@test"
 		],
 		"fix": "bin/kirby-cs fix",
-		"test": "cpx phpunit/phpunit:12.5.42"
+		"test": "cpx phpunit/phpunit:12.5.47"
 	}
 }

@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   php:
-    uses: getkirby/actions/.github/workflows/php.yml@5a2291a578b5304133b7e3106f3bb92f9385bea0 # 0.1.0
+    uses: getkirby/actions/.github/workflows/php.yml@277c7a811c85b1dabba7a8e0463e2604c6de65b6 # 0.3.2
     with:
       # the fixer refuses PHP versions that it doesn't support yet,
       # which the tests cover on purpose
