@@ -22,7 +22,7 @@ the tool and the rules out of the project's `vendor` directory:
 
 ```json
 "scripts": {
-	"fix": "cpx getkirby/php-cs:0.2.1 fix"
+	"fix": "cpx getkirby/php-cs:0.4.0 fix"
 }
 ```
 
