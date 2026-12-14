@@ -69,6 +69,7 @@ final class KirbySet extends AbstractRuleSetDefinition
 			],
 			'Kirby/no_blank_lines_after_phpdoc' => true,
 			'Kirby/no_multiple_statements_per_line' => true,
+			'Kirby/php_unit_hook_method_order' => true,
 			'Kirby/phpdoc_no_redundant_types' => true,
 			'Kirby/statement_indentation' => [
 				'stick_comment_to_next_continuous_control_statement' => true

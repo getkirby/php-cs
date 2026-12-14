@@ -53,6 +53,7 @@ Four `@PSR12` rules are switched off rather than overridden:
 | `Kirby/fully_qualified_strict_types`    | Shortens class names, but only in namespaced files, so templates keep working       |
 | `Kirby/no_blank_lines_after_phpdoc`     | As upstream, but leaves the docblock a file opens with alone                        |
 | `Kirby/no_multiple_statements_per_line` | As upstream, but only for files that are nothing but PHP                            |
+| `Kirby/php_unit_hook_method_order`      | Puts `#[Before]`, `#[After]` and other PHPUnit hooks next to `setUp()`/`tearDown()` |
 | `Kirby/phpdoc_no_redundant_types`       | Drops `@param` types that only repeat the native type hint, keeping the description |
 | `Kirby/statement_indentation`           | As upstream, but only for files that are nothing but PHP                            |
 
@@ -63,5 +64,5 @@ composer install
 composer test
 ```
 
-- `tests/fixtures` holds one `.in.php`/`.out.php` pair per case for the custom fixers alone, picked by the file name prefix (`block-`, `phpdoc-`, `shorten-`).
+- `tests/fixtures` holds one `.in.php`/`.out.php` pair per case for the custom fixers alone, picked by the file name prefix (`block-`, `hook-`, `phpdoc-`, `shorten-`).
 - `tests/integration` holds pairs that go through the whole rule set, which is where the custom rules and the upstream ones have to agree.

@@ -5,6 +5,7 @@ namespace Kirby\PhpCs\Tests;
 use Kirby\PhpCs\Fixer\ClassBlockSeparationFixer;
 use Kirby\PhpCs\Fixer\NamespacedFullyQualifiedStrictTypesFixer;
 use Kirby\PhpCs\Fixer\PhpdocNoRedundantTypesFixer;
+use Kirby\PhpCs\Fixer\PhpUnitHookMethodOrderFixer;
 use PhpCsFixer\Fixer\FixerInterface;
 use PhpCsFixer\Tokenizer\Tokens;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -23,6 +24,7 @@ class FixerTest extends TestCase
 
 		return match (strtok($name, '-')) {
 			'block'  => new ClassBlockSeparationFixer(),
+			'hook'   => new PhpUnitHookMethodOrderFixer(),
 			'phpdoc' => new PhpdocNoRedundantTypesFixer()
 		};
 	}

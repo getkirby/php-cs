@@ -7,6 +7,7 @@ use Kirby\PhpCs\Fixer\NamespacedFullyQualifiedStrictTypesFixer;
 use Kirby\PhpCs\Fixer\NoBlankLinesAfterPhpdocFixer;
 use Kirby\PhpCs\Fixer\NoMultipleStatementsPerLineFixer;
 use Kirby\PhpCs\Fixer\PhpdocNoRedundantTypesFixer;
+use Kirby\PhpCs\Fixer\PhpUnitHookMethodOrderFixer;
 use Kirby\PhpCs\Fixer\StatementIndentationFixer;
 use Kirby\PhpCs\RuleSet\KirbyRiskySet;
 use Kirby\PhpCs\RuleSet\KirbySet;
@@ -40,6 +41,7 @@ final class Config
 				new NoBlankLinesAfterPhpdocFixer(),
 				new NoMultipleStatementsPerLineFixer(),
 				new PhpdocNoRedundantTypesFixer(),
+				new PhpUnitHookMethodOrderFixer(),
 				new StatementIndentationFixer()
 			])
 			->registerCustomRuleSets([
